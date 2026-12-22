@@ -1,0 +1,6 @@
+# Logs written by the dashboard
+ground_software/favsat_dashboard/logs/
+# Optional personal background image
+ground_software/favsat_dashboard/data/background.jpg
+.DS_Store
+Thumbs.db
