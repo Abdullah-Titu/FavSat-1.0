@@ -1,6 +1,7 @@
 /*
  * FavSat 1.0 - ground station (base) firmware
- * Developed by DelX_Corp. All rights reserved.
+ * Copyright (c) 2026 Abdullah Titu (DelX_Corp)
+ * SPDX-License-Identifier: MIT
  *
  * Receives LoRa packets (SX1278, 433 MHz) and prints one line per packet:
  *   RSSI: -52 | SNR: 9.5 | Data: TEMP:27.4,HUM:61.0,...

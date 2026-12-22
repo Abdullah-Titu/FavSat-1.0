@@ -4,6 +4,12 @@ The first version of FavSat, a DIY CubeSat-inspired telemetry platform by DelX_C
 
 FavSat 1.0 is an educational ground prototype. It has not been flown in space and is not flight-qualified.
 
+| Satellite | Ground station |
+|---|---|
+| ![FavSat 1.0 satellite: a black cube frame with four metal tubes, on a blue stand](docs/satellite.jpg) | ![Ground station: Arduino Uno with a LoRa board on top, two battery cells, a switch and an antenna](docs/ground-station.jpg) |
+
+The satellite in the photo also carries a GPS antenna. The code in this repository does not read GPS.
+
 ![FavSat 1.0 dashboard running on simulated data](docs/dashboard-simulated.png)
 
 *The dashboard running in its built-in simulation mode.*
@@ -92,4 +98,4 @@ World map: "Equirectangular projection SW" by Strebe, [Wikimedia Commons](https:
 
 ## License
 
-Developed by DelX_Corp. All rights reserved. The world map keeps its own license, listed above.
+[MIT](LICENSE). You may use, change and share this project as long as you keep the copyright notice. The world map image is not covered by MIT and keeps its own license, listed above.

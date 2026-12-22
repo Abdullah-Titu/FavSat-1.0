@@ -1,5 +1,7 @@
 # Changelog
 
+Released under the MIT license, with photos of the original hardware.
+
 The first commit holds the original sketches. This lists what changed after that.
 
 ## File names

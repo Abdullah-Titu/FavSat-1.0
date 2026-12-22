@@ -1,6 +1,7 @@
 /*
  * FavSat 1.0 - satellite firmware
- * Developed by DelX_Corp. All rights reserved.
+ * Copyright (c) 2026 Abdullah Titu (DelX_Corp)
+ * SPDX-License-Identifier: MIT
  *
  * Reads a BME680 and a VEML7700 over I2C and transmits one text packet
  * per second over LoRa (SX1278, 433 MHz).

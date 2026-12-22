@@ -1,6 +1,7 @@
 /*
  * FavSat 1.0 - ground dashboard (Processing 4, Java mode)
- * Developed by DelX_Corp. All rights reserved.
+ * Copyright (c) 2026 Abdullah Titu (DelX_Corp)
+ * SPDX-License-Identifier: MIT
  *
  * Reads the ground station over USB serial, shows live telemetry and
  * writes every received packet to a CSV file in the sketch folder.
